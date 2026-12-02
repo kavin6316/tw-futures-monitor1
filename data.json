@@ -1,0 +1,39 @@
+{
+  "date": "2026/12/02",
+  "updated_at": "07:34:18",
+  "twse_close": "23,280",
+  "twse_pct": "+0.45%",
+  "futures_close": 23320,
+  "futures_high": 23415,
+  "futures_low": 23180,
+  "futures_diff": "+85",
+  "prev_swing_high": 23450,
+  "prev_swing_low": 23050,
+  "gap_lower_bottom": 23150,
+  "gap_upper_top": 23620,
+  "inst": {
+    "foreign": -2.67,
+    "trust": -24.81,
+    "dealer": -32.13
+  },
+  "stocks": [
+    {
+      "name": "台積電",
+      "code": "2330",
+      "price": 1055,
+      "diff": 10
+    },
+    {
+      "name": "聯發科",
+      "code": "2454",
+      "price": 1310,
+      "diff": 15
+    },
+    {
+      "name": "鴻海",
+      "code": "2317",
+      "price": 208,
+      "diff": -1.5
+    }
+  ]
+}
