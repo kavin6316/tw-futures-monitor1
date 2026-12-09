@@ -1,6 +1,6 @@
 {
-  "date": "2026/12/08",
-  "updated_at": "19:48:33",
+  "date": "2026/12/09",
+  "updated_at": "22:47:27",
   "twse_close": "23,280",
   "twse_pct": "+0.45%",
   "futures_close": 23320,
@@ -12,9 +12,9 @@
   "gap_lower_bottom": 23150,
   "gap_upper_top": 23620,
   "inst": {
-    "foreign": -249.46,
-    "trust": 8.16,
-    "dealer": 10.0
+    "foreign": -357.31,
+    "trust": -8.54,
+    "dealer": -9.01
   },
   "stocks": [
     {
